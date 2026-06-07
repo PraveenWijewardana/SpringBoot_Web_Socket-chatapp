@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+h1, h2 {
+    margin: 0 0 15px;
+    color: #333;
+}
+
+.hidden {
+    display: none;
+}
+
+.username-page-container {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #eb1616;
+    border-radius: 8px;
+    text-align: center;
+}
+
+#usernameForm input,
+#messageForm input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+#usernameForm button,
+#messageForm button {
+    padding: 10px 20px;
+    background-color: #eb1616;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#usernameForm button:hover,
+#messageForm button:hover {
+    background-color: #c41212;
+}
+
+.chat-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #eb1616;
+    border-radius: 8px;
+}
+
+.chat-header {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.onConnecting {
+    color: #eb1616;
+    font-size: 16px;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.message-area {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    height: 400px;
+    overflow-y: auto;
+    border: 1px solid #eee;
+    border-radius: 4px;
+}
+
+.message-area::-webkit-scrollbar {
+    width: 8px;
+}
+
+.message {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    background-color: #f1f1f1;
+    word-wrap: break-word;
+}
+
+.message .username {
+    font-weight: bold;
+}
+
+.message.join {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    text-align: center;
+}
+
+.message.leave {
+    background-color: #f8d7da;
+    color: #842029;
+    text-align: center;
+}
+
+.message.chat {
+    background-color: #cfe2ff;
+    color: #084298;
+}
+
+.message-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.message-form input {
+    flex: 1;
+    margin-bottom: 0;
+}

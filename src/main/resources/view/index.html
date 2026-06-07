@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Spring Web Socket Chat Application</title>
+</head>
+<body>
+    <div id="username-page">
+        <div class="username-page-container">
+            <h1>Spring WebSocket Chat</h1>
+            <form id="usernameForm">
+                <input type="text" id="name" placeholder="Enter your username" autocomplete="off">
+                <button type="submit">Start Chatting</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="chat-page" class="hidden">
+        <div class="chat-container">
+            <div class="chat-header">
+                <h2>Chat Room</h2>
+            </div>
+            <div id="onConnecting" class="onConnecting">Connecting to the server...</div>
+            <ul id="messageArea" class="message-area"></ul>
+            <form id="messageForm" class="message-form">
+                <input type="text" id="message" placeholder="Type your message here..." autocomplete="off">
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/stompjs@2.3.3/lib/stomp.min.js"></script>
+    <script src="js/chat.js"></script>
+</body>
+</html>
